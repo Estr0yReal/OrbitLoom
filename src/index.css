@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #FFFFFF;
+  color: #1D1D1F;
+}
+
+/* 自定义样式 */
+.time-block {
+  background-color: rgba(160, 82, 255, 0.1);
+  background-image: linear-gradient(45deg, rgba(160, 82, 255, 0.2) 25%, transparent 25%, transparent 50%, rgba(160, 82, 255, 0.2) 50%, rgba(160, 82, 255, 0.2) 75%, transparent 75%, transparent);
+  background-size: 10px 10px;
+}
